@@ -1,0 +1,163 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{414B1F82-DD6F-4F1E-852B-4AFB4272E197}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Poker_Game</RootNamespace>
+    <AssemblyName>Poker Game</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Board.cs" />
+    <Compile Include="BotControls.cs" />
+    <Compile Include="GameHandFunctions.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Hand.cs" />
+    <Compile Include="Hands.cs" />
+    <Compile Include="BotPlayer.cs" />
+    <Compile Include="Deck.cs" />
+    <Compile Include="Game.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Game.Designer.cs">
+      <DependentUpon>Game.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HumanPlayer.cs" />
+    <Compile Include="Player.cs" />
+    <Compile Include="PlayerControls.cs" />
+    <Compile Include="PlayerID.cs" />
+    <Compile Include="PokerMove.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Game.resx">
+      <DependentUpon>Game.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <Content Include="Blinds\Big Blind.png" />
+    <Content Include="Blinds\Dealer.png" />
+    <Content Include="Blinds\Small Blind.png" />
+    <Content Include="Blinds\eliminated.jpg" />
+    <Content Include="Player Photos\p1.jpg" />
+    <Content Include="Player Photos\p2.jpg" />
+    <Content Include="Player Photos\p3.jpg" />
+    <Content Include="Player Photos\p4.jpg" />
+    <Content Include="Player Photos\p5.jpg" />
+    <Content Include="Player Photos\p6.jpg" />
+    <Content Include="Playing Cards\back.jpg" />
+    <Content Include="Playing Cards\c10.png" />
+    <Content Include="Playing Cards\c2.png" />
+    <Content Include="Playing Cards\c3.png" />
+    <Content Include="Playing Cards\c4.png" />
+    <Content Include="Playing Cards\c5.png" />
+    <Content Include="Playing Cards\c6.png" />
+    <Content Include="Playing Cards\c7.png" />
+    <Content Include="Playing Cards\c8.png" />
+    <Content Include="Playing Cards\c9.png" />
+    <Content Include="Playing Cards\cA.png" />
+    <Content Include="Playing Cards\cJ.png" />
+    <Content Include="Playing Cards\cK.png" />
+    <Content Include="Playing Cards\cQ.png" />
+    <Content Include="Playing Cards\d10.png" />
+    <Content Include="Playing Cards\d2.png" />
+    <Content Include="Playing Cards\d3.png" />
+    <Content Include="Playing Cards\d4.png" />
+    <Content Include="Playing Cards\d5.png" />
+    <Content Include="Playing Cards\d6.png" />
+    <Content Include="Playing Cards\d7.png" />
+    <Content Include="Playing Cards\d8.png" />
+    <Content Include="Playing Cards\d9.png" />
+    <Content Include="Playing Cards\dA.png" />
+    <Content Include="Playing Cards\dJ.png" />
+    <Content Include="Playing Cards\dK.png" />
+    <Content Include="Playing Cards\dQ.png" />
+    <Content Include="Playing Cards\h10.png" />
+    <Content Include="Playing Cards\h2.png" />
+    <Content Include="Playing Cards\h3.png" />
+    <Content Include="Playing Cards\h4.png" />
+    <Content Include="Playing Cards\h5.png" />
+    <Content Include="Playing Cards\h6.png" />
+    <Content Include="Playing Cards\h7.png" />
+    <Content Include="Playing Cards\h8.png" />
+    <Content Include="Playing Cards\h9.png" />
+    <Content Include="Playing Cards\hA.png" />
+    <Content Include="Playing Cards\hJ.png" />
+    <Content Include="Playing Cards\hK.png" />
+    <Content Include="Playing Cards\hQ.png" />
+    <Content Include="Playing Cards\s10.png" />
+    <Content Include="Playing Cards\s2.png" />
+    <Content Include="Playing Cards\s3.png" />
+    <Content Include="Playing Cards\s4.png" />
+    <Content Include="Playing Cards\s5.png" />
+    <Content Include="Playing Cards\s6.png" />
+    <Content Include="Playing Cards\s7.png" />
+    <Content Include="Playing Cards\s8.png" />
+    <Content Include="Playing Cards\s9.png" />
+    <Content Include="Playing Cards\sA.png" />
+    <Content Include="Playing Cards\sJ.png" />
+    <Content Include="Playing Cards\sK.png" />
+    <Content Include="Playing Cards\sQ.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
